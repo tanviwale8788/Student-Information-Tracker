@@ -14,3 +14,10 @@ A mini project developed  as part of of an Agile practical assignment to manage 
 ## Branching Strategy
 - main: Stable code 
 - feature branches: Individual features
+
+## features
+- Add Student Details
+- view student Information
+-  update student records
+-  Delete student records
+-  Maintain student data
